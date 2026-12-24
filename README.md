@@ -1,4 +1,50 @@
-# Libreng Tubig
+<div align="center">
+
+# 💧 Libreng Tubig · Free water, toilets and shade
+
+**A free map of Metro Manila showing drinking water, public toilets and covered shelters for commuters, walkers and delivery riders.**
+
+
+[![Open the live app](https://img.shields.io/badge/open-live_map-2f81f7?style=for-the-badge&labelColor=0d1117)](https://libreng-tubig.vercel.app)
+<br>
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square&labelColor=0d1117)](LICENSE)
+[![Data](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&labelColor=0d1117)](https://www.openstreetmap.org)
+[![Map](https://img.shields.io/badge/MapLibre_GL-396CB2?style=flat-square&labelColor=0d1117)](https://maplibre.org)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&labelColor=0d1117)](https://vitejs.dev)
+[![Public good](https://img.shields.io/badge/public--good-0b7d70?style=flat-square&labelColor=0d1117)](#-how-to-use)
+[![English and Tagalog](https://img.shields.io/badge/EN_%2F_Tagalog-f0a500?style=flat-square&labelColor=0d1117)](#-how-to-use)
+
+[▶️ Preview](#preview) · [📸 Screenshots](#-screenshots) · [🚀 How to Use](#-how-to-use) · [🤖 For AI Agents](#-for-ai-agents)
+
+</div>
+
+<a id="preview"></a>
+
+## ▶️ Preview
+
+<div align="center">
+
+<img src="docs/media/showcase.gif" width="800" alt="Animated tour of the Libreng Tubig map: water, toilet and shelter layers, filters and spot details.">
+
+</div>
+
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/media/desktop.jpg" alt="The Libreng Tubig map of Metro Manila with clustered water, toilet and shelter pins and the layers panel."></td>
+    <td align="center" width="50%"><img src="docs/media/mobile.jpg" width="240" alt="Libreng Tubig on a phone."></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🗺️ Find water, toilets, shade</b><br><sub>Three toggleable layers with clustering and a legend.</sub></td>
+    <td align="center"><b>📱 Handy on the street</b><br><sub>Use your location to find the nearest spot, with directions.</sub></td>
+  </tr>
+</table>
+
+---
+
+## Libreng Tubig
 
 **Free water, toilets and shade.** A free, public-good map of Metro Manila showing drinking water, public toilets and covered shelters, for commuters, walkers and delivery riders. Live at https://libreng-tubig.vercel.app
 
@@ -69,3 +115,37 @@ Donate: https://github.com/sponsors/0xjitsu <!-- TODO: placeholder until the acc
 ## License
 
 MIT
+
+## 🚀 How to Use
+
+### ⚡ Quick Start
+
+```bash
+git clone https://github.com/0xjitsu/libreng-tubig.git
+cd libreng-tubig
+npm install
+npm run dev        # Vite dev server
+```
+Or just open the live map: https://libreng-tubig.vercel.app
+
+### 🧭 Workflows
+
+1. 🧭 **Move around the map** and toggle the water, toilets and shelter layers.
+2. 🚰 **Filter** for known free spots, wheelchair accessible spots, or spots open now.
+3. 📍 **Tap a pin** for details (fee, hours, wheelchair, bottle refill) plus **Directions** and **Edit on OpenStreetMap**.
+4. ➕ **Add a missing spot** to open the OpenStreetMap editor at the current view.
+
+## 🤖 For AI Agents
+
+- Start with this README, especially **Data**, **Attribution and licences** and **Limitations**.
+- Static GeoJSON lives in `public/data/`; refresh it with `npm run fetch-data` (see **Refresh the data**). The GeoJSON is ODbL.
+- Checks: `npm run lint`, `npm run build`, `npm run smoke`.
+- README media lives in `docs/media/` (showcase GIF and screenshots).
+
+<div align="center">
+
+**Free water, toilets and shade, mapped. 💧**
+
+Made by [Berna Misa](https://github.com/0xjitsu)
+
+</div>
